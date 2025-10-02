@@ -54,7 +54,7 @@
 
             <div class="mainVideoBox">
                 <video id="mainVideo" autoplay muted loop>
-                    <source src="./video/mainVideo.mp4" type="video/mp4">
+                    <source src="video/mainVideo.mp4" type="video/mp4">
                 </video>
                 <div class="mainContent">
                     <div class="mainTextBox">
@@ -263,16 +263,16 @@
             header.style.backgroundColor = '#fff';
             header.style.boxShadow = '0 0 15px rgba(100,100,100,0.2)'
             navLinks.forEach(a => a.style.color = '#333'); 
-            userIcon.style.backgroundImage = "url('./img/user_black.svg')"; 
-            logo.style.backgroundImage = "url('./img/logo.svg')";
+            userIcon.style.backgroundImage = "url('img/user_black.svg')"; 
+            logo.style.backgroundImage = "url('img/logo.svg')";
             logo.style.backgroundSize = 'contain'
             
             } else {
             // main 영역 
             header.style.backgroundColor = 'transparent';
             navLinks.forEach(a => a.style.color = '#fff');
-            userIcon.style.backgroundImage = "url('./img/user_white.svg')";
-            logo.style.backgroundImage = "url('./img/logo_white.svg')";
+            userIcon.style.backgroundImage = "url('img/user_white.svg')";
+            logo.style.backgroundImage = "url('img/logo_white.svg')";
             }
         });
 
@@ -298,9 +298,9 @@
 
             function mobileVideoSource(){
                 if(window.innerWidth <= 767){
-                    source.src = '/video/mobile_mainVideo.mp4'
+                    source.src = 'video/mobile_mainVideo.mp4'
                 }else{
-                    source.src = '/video/mainVideo.mp4'
+                    source.src = 'video/mainVideo.mp4'
                 }
                 video.load();
             }
