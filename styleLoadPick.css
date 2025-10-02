@@ -77,10 +77,10 @@ body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-
     border-radius: 50%;
 }
 
-.pr1{background-image: url(./img/sub1_pr1.jpg);}
-.pr2{background-image: url(./img/sub1_pr2.JPEG);}
-.pr3{background-image: url(./img/sub1_pr3.jpg);}
-.pr4{background-image: url(./img/sub1_pr4.jpg);}
+.pr1{background-image: url(img/sub1_pr1.jpg);}
+.pr2{background-image: url(img/sub1_pr2.JPEG);}
+.pr3{background-image: url(img/sub1_pr3.jpg);}
+.pr4{background-image: url(img/sub1_pr4.jpg);}
 
 .sec1AsideBottom{
     background-color: #fafafa;
@@ -205,7 +205,7 @@ body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-
     width: 120px;
     height: 25px;
     /* background-color: antiquewhite; */
-    background-image: url(/img/logo_white.svg);
+    background-image: url(img/logo_white.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -305,7 +305,7 @@ body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-
     .sec1Profile{
     width: 90px;
     height: 90px;
-    background-color: blueviolet;
+    /* background-color: blueviolet; */
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;

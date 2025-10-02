@@ -60,15 +60,15 @@ input:focus{
     background-size: cover;
 }
 
-.img1{background-image: url(/img/sec3_img1.jpg);}
-.img2{background-image: url(/img/sec3_img2.jpg);}
-.img3{background-image: url(/img/sec3_img3.jpg);}
-.img4{background-image: url(/img/sec3_img4.jpg);}
-.img5{background-image: url(/img/sub3_img4.jpg);}
-.img6{background-image: url(/img/sub3_img5.jpg);}
-.img7{background-image: url(/img/sub3_img6.jpg);}
-.img8{background-image: url(/img/sub3_img7.jpg);}
-.img9{background-image: url(/img/sub3_img8.jpg);}
+.img1{background-image: url(img/sec3_img1.jpg);}
+.img2{background-image: url(img/sec3_img2.jpg);}
+.img3{background-image: url(img/sec3_img3.jpg);}
+.img4{background-image: url(img/sec3_img4.jpg);}
+.img5{background-image: url(img/sub3_img4.jpg);}
+.img6{background-image: url(img/sub3_img5.jpg);}
+.img7{background-image: url(img/sub3_img6.jpg);}
+.img8{background-image: url(img/sub3_img7.jpg);}
+.img9{background-image: url(img/sub3_img8.jpg);}
 
 .sec1TextBox{
     display: flex;
@@ -143,7 +143,7 @@ input:focus{
     background-color: transparent;
     border-radius: 50px;
     border: none;
-    background-image: url(./img/search.svg);
+    background-image: url(img/search.svg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: 80%;
@@ -191,7 +191,7 @@ input:focus{
     width: 120px;
     height: 25px;
     /* background-color: antiquewhite; */
-    background-image: url(/img/logo_white.svg);
+    background-image: url(img/logo_white.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;

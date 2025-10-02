@@ -63,12 +63,12 @@ li{
     cursor: pointer;
 }
 
-.img1{background-image: url(/img/sub2_item1.jpg);}
-.img2{background-image: url(/img/sub2_item2.jpg);}
-.img3{background-image: url(/img/sub2_item3.jpg);}
-.img4{background-image: url(/img/sub2_item4.jpg);}
-.img5{background-image: url(/img/sub2_item5.jpg);}
-.img6{background-image: url(/img/sub2_item6.jpg);}
+.img1{background-image: url(img/sub2_item1.jpg);}
+.img2{background-image: url(img/sub2_item2.jpg);}
+.img3{background-image: url(img/sub2_item3.jpg);}
+.img4{background-image: url(img/sub2_item4.jpg);}
+.img5{background-image: url(img/sub2_item5.jpg);}
+.img6{background-image: url(img/sub2_item6.jpg);}
 
 .btn{
     width: 40px;
@@ -124,7 +124,7 @@ li{
     width: 120px;
     height: 25px;
     /* background-color: antiquewhite; */
-    background-image: url(/img/logo_white.svg);
+    background-image: url(img/logo_white.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;

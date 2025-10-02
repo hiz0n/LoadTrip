@@ -131,7 +131,7 @@ body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-
     width: 40%;
     height: 600px;
     border-radius: 10px;
-    background-image: url(./img/sub4.jpeg);
+    background-image: url(img/sub4.jpeg);
     background-size: cover;
     background-position: center;
     box-shadow: 3px 3px 10px rgba(100,100,100,0.3);
@@ -175,7 +175,7 @@ body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-
     width: 120px;
     height: 25px;
     /* background-color: antiquewhite; */
-    background-image: url(/img/logo_white.svg);
+    background-image: url(img/logo_white.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
