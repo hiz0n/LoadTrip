@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>랜덤 여행 카드 뒤집기 + 스크램블</title>
+<style>
+  body{
+    font-family:-apple-system, BlinkMacSystemFont,"Noto Sans KR",sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100vh;background:#f6f7fb;margin:0;
+  }
+  .card-wrapper{
+    perspective: 1000px;
+  }
+  .card{
+    width:320px;height:200px;
+    position:relative;
+    transform-style:preserve-3d;
+    transition:transform 0.7s cubic-bezier(.4,.2,.2,1);
+    cursor:pointer;
+  }
+  .card.flip{
+    transform: rotateY(180deg);
+  }
+  .card-face{
+    position:absolute;top:0;left:0;
+    width:100%;height:100%;
+    border-radius:14px;
+    display:flex;align-items:center;justify-content:center;
+    backface-visibility:hidden;
+    box-shadow:0 12px 28px rgba(0,0,0,0.1);
+  }
+  .card-front{
+    background:#2563eb;
+    color:white;
+    font-size:1.4rem;
+    font-weight:600;
+    letter-spacing:1px;
+  }
+  .card-back{
+    background:white;
+    transform: rotateY(180deg);
+    flex-direction:column;
+    font-size:1.8rem;
+    font-weight:700;
+  }
+  .result{ min-height:2.2rem; }
+  .btn{
+    display:block;margin-top:1rem;
+    padding:6px 12px;
+    border-radius:8px;border:none;
+    background:#2563eb;color:white;font-weight:600;
+    cursor:pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="card-wrapper">
+  <div id="card" class="card">
+    <!-- 앞면 -->
+    <div class="card-face card-front">
+      오늘의 여행지를 뽑아보세요
+    </div>
+    <!-- 뒷면 -->
+    <div class="card-face card-back">
+      <div id="result" class="result">—</div>
+      <button id="retry" class="btn">다시 뽑기</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const destinations = ["강릉","부산","전주","여수","속초","경주","통영","춘천","남해","울릉도"];
+const CHARSET = "가나다라마바사아자차카타파하ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+
+const card = document.getElementById("card");
+const resultEl = document.getElementById("result");
+const retryBtn = document.getElementById("retry");
+
+// 처음 클릭 → 카드 뒤집고 스크램블 실행
+card.addEventListener("click", async () => {
+  if (!card.classList.contains("flip")) {
+    card.classList.add("flip");
+    const choice = destinations[Math.floor(Math.random()*destinations.length)];
+    resultEl.textContent = " ";
+    await scrambleReveal(resultEl, choice, {duration:1400, charset:CHARSET});
+  }
+});
+
+// 다시 뽑기 → 카드 앞면으로 돌렸다가 다시 뒤집으며 새 결과
+retryBtn.addEventListener("click", () => {
+  card.classList.remove("flip");
+  setTimeout(() => {
+    const choice = destinations[Math.floor(Math.random()*destinations.length)];
+    resultEl.textContent = " ";
+    setTimeout(() => scrambleReveal(resultEl, choice, {duration:1400, charset:CHARSET}), 500);
+    card.classList.add("flip");
+  }, 500);
+});
+
+// 스크램블 함수
+function scrambleReveal(el, finalText, options = {}) {
+  const {
+    duration = 1200,
+    fps = 40,
+    charset = CHARSET
+  } = options;
+
+  return new Promise(resolve => {
+    const start = performance.now();
+    const len = [...finalText].length;
+    const lockTimes = [];
+    for (let i=0;i<len;i++){
+      const base = i/len;
+      const jitter = Math.random()*0.3;
+      lockTimes.push(start + duration*(0.15+base*0.7+jitter));
+    }
+    function randChar(){ return charset.charAt(Math.floor(Math.random()*charset.length)); }
+
+    function update(now){
+      let display=""; let locked=0;
+      const chars=[...finalText];
+      for (let i=0;i<len;i++){
+        if (now>=lockTimes[i]){ display+=chars[i]; locked++; }
+        else display+=randChar();
+      }
+      el.textContent=display;
+      if (locked>=len){ resolve(); return; }
+      requestAnimationFrame(update);
+    }
+    requestAnimationFrame(update);
+  });
+}
+</script>
+</body>
+</html>

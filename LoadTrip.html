@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Load Trip</title>
+    <link rel="stylesheet" href="/style.css">
+
+    <link rel="stylesheet" as="style" crossorigin
+  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+</head>
+<body>
+    <!-- 이하 헤더 -->
+    <header>
+        <div class="inHeader">
+            <a href="#"><div class="logo"></div></a>
+            <nav class="pcNav">
+                <a href="LoadPick.html" target="_self"><h4>Load Pick</h4></a>
+                <a href="LoadStory.html" target="_self"><h4>Load Story</h4></a>
+                <a href="LoadMate.html" target="_self"><h4>Load Mate</h4></a>
+                <a href="RandomLoad.html" target="_self"><h4>Random Load</h4></a>
+            </nav>
+            <a href="join.html" target="_self"><div class="user"></div></a>
+            
+            <!-- header 내부 -->
+<button id="hamburgerBtn" class="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+  <span class="hamburger__bar"></span>
+  <span class="hamburger__bar"></span>
+  <span class="hamburger__bar"></span>
+</button>
+
+<!-- 모바일 전용 네비 -->
+<nav id="mobileNav" class="mobile-nav" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="mobile-nav__backdrop" data-close></div>
+  <div class="mobile-nav__panel" role="menu" aria-label="모바일 네비게이션">
+    <button class="mobile-nav__close" aria-label="메뉴 닫기" data-close>&times;</button>
+
+    <!-- 네비 링크 -->
+    <ul class="mobile-nav__list">
+      <li><a href="LoadPick.html">Load Pick</a></li>
+      <li><a href="LoadStory.html">Load Story</a></li>
+      <li><a href="LoadMate.html">Load Mate</a></li>
+      <li><a href="RandomLoad.html">Random Load</a></li>
+      <li><a href="join.html">회원가입</a></li>
+    </ul>
+  </div>
+</nav>
+
+        </div>
+        </header>
+
+        <!-- 이하 메인 -->
+        <section id="main">
+
+            <div class="mainVideoBox">
+                <video id="mainVideo" autoplay muted loop>
+                    <source src="/video/mainVideo.mp4" type="video/mp4">
+                </video>
+                <div class="mainContent">
+                    <div class="mainTextBox">
+                        <h1>우리의 여행은<br>계획부터 즐거워야 하니까!</h1>
+                        <p>여행을 기록하고 공유하며, 함께 떠날 인연을 만나고 새로운 곳에 도달하는 경험<br>
+                        Load Trip에서 여행은 혼자가 아닌 모두의 이야기가 됩니다.</p>
+                        <a href="#sec1"> <button id="mainBtn">지금 출발하기</button></a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 이하 섹션 1 -->
+        <section id="sec1">
+            <div class="contentGuideLine">
+                <div class="sec1TextBox">
+                    <h1>Load Pick</h1>
+                    <p>로드트립 여행자들이 남긴 최고의 순간</p>
+                </div>
+                <div class="sec1contentBox">
+                    <div class="sec1content">
+                        <h4>노을 아래서의 감성캠핑</h4>
+                    </div>
+                    <div class="sec1content">
+                        <h4>가장 특별했던 허니문</h4>
+                    </div>
+                    <div class="sec1content">
+                        <h4>벚꽃 따라 걷는 일본 여행</h4>
+                    </div>
+                    <div class="sec1content">
+                        <h4>레일 위에서 시작된 인연</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 이상 섹션 1 -->
+
+
+        <!-- 이하 섹션 2 -->
+        <section id="sec2">
+            <div class="contentGuideLine">
+                <div class="sec2TextBox">
+                    <h1>Load Story</h1>
+                    <p>나의 발자취, 또 다른 여정의 시작</p>
+                </div>
+                <div class="sec2contentBox">
+                    <div class="sec2content">
+                        <p>강릉</p>
+                        <h4>카페 투어로 꽉 채운 2박 3일의 강릉</h4>
+                        <p>2025.09.14</p>
+                    </div>
+                    <div class="sec2content">
+                        <p>싱가포르</p>
+                        <h4>마리나 베이 샌즈에서에서 내려다 본 야경</h4>
+                        <p>2025.09.12 </p>
+                    </div>
+                    <div class="sec2content">
+                        <p>부산</p>
+                        <h4>광안대교 야경 데이트</h4>
+                        <p>2025.09.11</p>
+                    </div>
+                    <div class="sec2content">
+                        <p>가평</p>
+                        <h4>가평 빠지 MT 후기!</h4>
+                        <p>2025.09.11</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 이상 섹션 2 -->
+
+        <!-- 이하 섹션 3 -->
+        <section id="sec3">
+            <div class="contentGuideLine">
+                <div class="sec3TextBox">
+                    <h1>Load Mate</h1>
+                    <p>여행의 즐거움은 함께할 때 배가 된다</p>
+                </div>
+                <div class="sec3ContentBox">
+
+                    <div class="sec3Card">
+                        <div class="sec3CardAside sec3Img1"></div>
+                        <div class="sec3CardBside">
+                            <h4>도쿄, 일본</h4>
+                            <h5>2025.10.10 ~ 2025.10.15</h5>
+                            <div class="sec3SpanBundle">
+                                <span>미식 여행</span>
+                                <span>인생샷</span>
+                                <span>쇼핑</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sec3Card">
+                        <div class="sec3CardAside sec3Img2"></div>
+                        <div class="sec3CardBside">
+                            <h4>제주도, 대한민국</h4>
+                            <h5>2025.11.02 ~ 2025.11.04</h5>
+                            <div class="sec3SpanBundle">
+                                <span>힐링</span>
+                                <span>드라이브</span>
+                                <span>카페 탐방</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sec3Card">
+                        <div class="sec3CardAside sec3Img3">
+                        </div>
+                        <div class="sec3CardBside">
+                            <h4>세부, 필리핀</h4>
+                            <h5>2025.11.17 ~ 2025.11.22</h5>
+                            <div class="sec3SpanBundle">
+                                <span>해양 액티비티</span>
+                                <span>휴양</span>
+                                <span>석양 감상</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sec3Card">
+                        <div class="sec3CardAside sec3Img4"></div>
+                        <div class="sec3CardBside">
+                            <h4>평창, 대한민국</h4>
+                            <h5>2025.12.20 ~ 2025.12.22</h5>
+                            <div class="sec3SpanBundle">
+                                <span>액티비티</span>
+                                <span>힐링</span>
+                                <span>인생샷</span>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+        </div>
+        </section>
+        <!-- 이상 섹션 3 -->
+
+        <!-- 이하 섹션 4 -->
+        <section id="sec4">
+            <div class="contentGuideLine">
+
+                <div class="sec4TextBox">
+                    <h1>Random Load</h1>
+                    <p>예상치 못한 길에서 시작되는 이야기</p>
+                </div>
+                <div class="sec4ContentBox">
+                    <div class="sec4TopContent">
+                        <div class="sec4SideBox">
+                            <div class="sec4TopAside">
+                                <div class="sec4Profile"></div>
+                                <h1>우리 같이 떠나보자!</h1>
+                            </div>
+                            <div class="sec4TopBside">
+                                <h1>좋아! 그런데... 어디로?</h1>
+                                <div class="sec4Profile"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sec4BottomContent">
+                        <div id="sec4RandomDisplay">text</div>
+                        <a href="RandomLoad.html" target="_self"><div class="send"></div></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- 이상 섹션 4 -->
+
+        <!-- 이하 푸터 -->
+        <footer id="footer">
+            <div class="contentGuideLine">
+                <div class="footerContent">
+                    <div class="footerAside">
+                        <a href="#"><div class="footerLogo"></div></a>
+                        <div class="add">
+                            <p>Load Trip &nbsp; 대표 하희정 &nbsp; 경기도 안산시 고잔2길 45</p>
+                            <p>대표전화 070-0435-4357 &nbsp; 이메일 Load@trip.co.kr</p>
+                        </div>
+                        <p>LOAD TRIP ALL RIGHTS RESERVED.</p>
+                    </div>
+                    <div class="footerBside">
+                        <button>기획안 다운로드</button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- 이상 푸터 -->
+
+        <script>
+
+        // 헤더, 로고, 내비, 사용자 아이콘 선택
+        let header = document.querySelector('header');
+        let logo = document.querySelector('.logo');
+        let navLinks = document.querySelectorAll('.pcNav a');
+        let userIcon = document.querySelector('.user');
+
+        // 스크롤 이벤트
+        window.addEventListener('scroll', () => {
+            let main = document.getElementById('main');
+            let mainBottom = main.offsetHeight;
+
+            if (window.scrollY > mainBottom) {
+            // main 영역 벗어남
+            header.style.backgroundColor = '#fff';
+            header.style.boxShadow = '0 0 15px rgba(100,100,100,0.2)'
+            navLinks.forEach(a => a.style.color = '#333'); 
+            userIcon.style.backgroundImage = "url('./img/user_black.svg')"; 
+            logo.style.backgroundImage = "url('./img/logo.svg')";
+            logo.style.backgroundSize = 'contain'
+            
+            } else {
+            // main 영역 
+            header.style.backgroundColor = 'transparent';
+            navLinks.forEach(a => a.style.color = '#fff');
+            userIcon.style.backgroundImage = "url('./img/user_white.svg')";
+            logo.style.backgroundImage = "url('./img/logo_white.svg')";
+            }
+        });
+
+            // 햄버거메뉴
+            let btn = document.getElementById('hamburgerBtn');
+            let mobileNav = document.getElementById('mobileNav');
+            let closeEls = mobileNav.querySelectorAll('[data-close]');
+
+            btn.addEventListener('click', () => {
+            mobileNav.classList.toggle('open');
+            btn.classList.toggle('open');
+            });
+
+            closeEls.forEach(el => el.addEventListener('click', () => {
+            mobileNav.classList.remove('open');
+            btn.classList.remove('open');
+            }));
+
+
+            // 메인 영상 로드
+            let video = document.getElementById('mainVideo')
+            let source = video.querySelector('source')
+
+            function mobileVideoSource(){
+                if(window.innerWidth <= 767){
+                    source.src = '/video/mobile_mainVideo.mp4'
+                }else{
+                    source.src = '/video/mainVideo.mp4'
+                }
+                video.load();
+            }
+
+            mobileVideoSource()
+
+            window.addEventListener("resize", mobileVideoSource)
+
+
+            // sec4 랜덤
+            let display = document.getElementById('sec4RandomDisplay')
+
+            // 무작위로 발동할 여행지 배열
+            let places = ["서울", "부산", "인천", "대구", "대전",
+                        "광주", "강릉", "속초", "춘천", "전주",
+                        "여수", "통영", "제주도", "울산", "포항",
+                        "경주", "평창", "남해", "안동", "가평",
+                        "도쿄", "오사카", "파리", "뉴욕", "방콕"]
+
+            function changeText(newText) {
+                display.style.opacity = 0;          // 투명하게
+                setTimeout(() => {
+                    display.textContent = newText;    // 글자 교체
+                    display.style.opacity = 1;        // 다시 나타남
+                }, 300); // CSS transition 시간과 맞추기
+            }
+
+            let rollingInterval
+            let cycleTimeout
+
+            function startRolling(){
+                let index = Math.floor(Math.random() * places.length)
+
+                rollingInterval = setInterval(()=>{
+                    display.textContent = places[index % places.length] + ' 가자!'
+                    index++
+                }, 100)
+
+                cycleTimeout = setTimeout(()=>{
+                    clearInterval(rollingInterval)
+                    let randomPlace = places[Math.floor(Math.random() * places.length)]
+                    display.textContent = randomPlace +' 가자!'
+
+                    setTimeout(startRolling, 3000)
+                }, 3000)
+            }
+
+            startRolling()
+        </script>
+</body>
+</html>

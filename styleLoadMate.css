@@ -1,0 +1,215 @@
+*{margin: 0; padding: 0; text-decoration: none; list-style: none;}
+
+html{scroll-behavior: smooth;}
+
+:root {
+    --font-primary: 'Pretendard', -apple-system, BlinkMacSystemFont,
+                    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;}
+
+body{width: 100vw; overflow-x: hidden; font-size: 16px; font-family: var(--font-primary);
+    font-weight: 400; color: #333;}
+
+input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.contentGuideLine{
+    width: 85%;
+    height: auto;
+}
+
+#sec1{
+    /* width: 100vw; */
+    height: auto;
+    padding: 60px 0;
+    /* background-color: pink; */
+    overflow-x: hidden;
+    background-color: #f6f6f6;
+}
+
+.imgRollingBox{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.mateCard{
+    width: 300px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+    gap: 30px;
+    box-shadow: 3px 3px 10px rgba(100,100,100,0.1);
+    flex-shrink: 0;
+}
+
+.placeImg{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* background-color: violet; */
+    background-position: center;
+    background-size: cover;
+}
+
+.img1{background-image: url(/img/sec3_img1.jpg);}
+.img2{background-image: url(/img/sec3_img2.jpg);}
+.img3{background-image: url(/img/sec3_img3.jpg);}
+.img4{background-image: url(/img/sec3_img4.jpg);}
+.img5{background-image: url(/img/sub3_img4.jpg);}
+.img6{background-image: url(/img/sub3_img5.jpg);}
+.img7{background-image: url(/img/sub3_img6.jpg);}
+.img8{background-image: url(/img/sub3_img7.jpg);}
+.img9{background-image: url(/img/sub3_img8.jpg);}
+
+.sec1TextBox{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.place{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.date{
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.spanBunddle>span{
+    padding: 2px 5px;
+    border: 2px solid #ddd;
+    color: #777;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* 이상 섹션 1 */
+
+/* 이하 섹션 2 */
+#sec2{
+    width: 100%;
+    height: auto;
+    padding: 120px 0 60px 0;
+}
+
+.searchBox{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+#sec2 h2{
+    font-size: 40px;
+}
+
+.searchInput{
+    width: 600px;
+    background-color: #fffbf9;
+    height: 60px;
+    border-radius: 60px;
+    padding: 5px 20px;
+    border: 4px solid #ef8c40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#inPlace{
+    width: 500px;
+    height: 50px;
+    border: none;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: transparent;
+}
+
+#searchBtn{
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50px;
+    border: none;
+    background-image: url(./img/search.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 80%;
+    cursor: pointer;
+}
+
+
+/* 이상 섹션 2 */
+
+/* 이하 푸터 */
+#footer{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    position: relative;
+    color: #fff;
+} 
+
+.footerContent{
+    width: 100%;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footerAside, .footerBside{
+    height: 143px;
+    position: relative;
+    display: flex;
+}
+
+.footerAside{
+    
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footerAside p{
+    color: #aaa;
+}
+
+.footerLogo{
+    width: 120px;
+    height: 25px;
+    /* background-color: antiquewhite; */
+    background-image: url(/img/logo_white.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    cursor: pointer;
+}
+
+.footerBside{
+    align-items: end;
+}
+
+.footerBside>button{
+    font-size: 16px;
+    font-weight: 600;
+    border: 3px solid #eee;
+    background-color: transparent;
+    padding: 8px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    }
+/* 이상 푸터 */
